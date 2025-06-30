@@ -14,4 +14,4 @@ _"Apple Plate"_
 
 _"Apple Plated"_
 
-This works with every food type in the game, as long as you (obviously) change the name “Apple” to whatever item you're trying to get the model for that's on a plate. Have fun decorating. :)
+This works with every food type in the game, as long as you (obviously) change the name “Apple” to whatever item you're trying to get the model for that's on a plate. It's also very important to have the correct capitalizations for the words (so "Apple" not "apple"). Have fun decorating. :)
